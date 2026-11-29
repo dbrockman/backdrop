@@ -48,7 +48,7 @@ pub fn run(paths: AppPaths) {
             .detach();
 
             let options = WindowOptions {
-                window_bounds: Some(WindowBounds::centered(size(px(1200.), px(800.)), cx)),
+                window_bounds: Some(WindowBounds::centered(None, size(px(1200.), px(800.)), cx)),
                 window_min_size: Some(size(px(640.), px(400.))),
                 app_id: Some(APP_ID.into()),
                 titlebar: Some(TitlebarOptions {
