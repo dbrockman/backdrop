@@ -30,7 +30,7 @@ thiserror = "2"
 toml = "1"
 trash = "5"
 ureq = "3"
-walkdir = "2"
+walkdir = "3"
 
 [profile.release]
 lto = "thin"
